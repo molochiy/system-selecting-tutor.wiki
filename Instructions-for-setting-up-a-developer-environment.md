@@ -6,7 +6,7 @@
 6. Open SST\SST.sln using Microsoft Visual Studio 2015
 7. Open App.config in SST.DesktopUI project
 8. Write in App.config section:
-9. If you use SQL Server Authentication: <add name="SSTDb" connectionString="Server=[server name];Database=SST;User Id=[login];Password=[password]"/>
-10. If you use Windows Authentication: <add name="SSTDb" connectionString="Server=[server name];Database=SST;Trusted_Connection=True"/>
-11. In Solution Explorer find SST.DesktopUI project -> Context menu -> Set as StartUp Project
-12. Press "F5".
+* If you use SQL Server Authentication: `<add name="SSTDb" connectionString="Server=[server name];Database=SST;User Id=[login];Password=[password]"/>` 
+* If you use Windows Authentication: `<add name="SSTDb" connectionString="Server=[server name];Database=SST;Trusted_Connection=True"/>`
+9. In Solution Explorer find SST.DesktopUI project -> Context menu -> Set as StartUp Project
+10. Press "F5".
