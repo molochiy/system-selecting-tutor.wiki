@@ -1,1 +1,1 @@
-Welcome to the system-selecting-tutor wiki!
+Idea of project: order tutor for education
